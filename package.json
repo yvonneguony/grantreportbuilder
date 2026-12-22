@@ -1,0 +1,7 @@
+{
+  "name": "grant-report-builder",
+  "version": "0.1.0",
+  "description": "Turns a Salesforce export and a funder's questions into a draft grant report with a source for every number.",
+  "license": "MIT",
+  "scripts": { "test": "node --test tests/core.test.js", "sample": "node scripts/make-sample-data.js" }
+}
